@@ -7,7 +7,7 @@
           full-bleed-section
           layout-engine-section
           background-width--full-bleed
-          section-height--small
+          home-hero-section
           content-width--wide
           horizontal-alignment--center
           vertical-alignment--top
@@ -30,3 +30,21 @@
 <script setup lang="ts">
   import homeImageUrl from '../assets/home/stella_home.jpg'
 </script>
+
+<style scoped>
+.home-hero-section {
+  position: relative;
+  min-height: 100vh;
+}
+
+.home-hero-section .section-background {
+  position: absolute;
+  inset: 0;
+}
+
+.home-hero-section .section-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+</style>

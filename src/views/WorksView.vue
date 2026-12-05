@@ -6,7 +6,7 @@
           full-bleed-section
           layout-engine-section
           background-width--full-bleed
-          section-height--small
+          works-image-section
           content-width--wide
           horizontal-alignment--center
           vertical-alignment--middle
@@ -15,7 +15,7 @@
           <div id="Top" class="section-border">
             <div class="section-background">
               <img :src="worksImageUrl" alt="Stella G Gitelman Willoughby" width="3840" height="1656"
-                style="display:block;object-position: 50% 50%" sizes="(max-width: 799px) 200vw, 100vw">
+                style="display:block;object-position: 50% 50%;object-fit: contain" sizes="(max-width: 799px) 200vw, 100vw">
               <div class="section-background-overlay" style="opacity: 0;"></div>
             </div>
           </div>
@@ -412,6 +412,12 @@
 
 <style scoped>
 @import '@/assets/works/works.css';
+
+.works-image-section {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 3840 / 1656;
+}
 </style>
 
 <script setup lang="ts">

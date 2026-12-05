@@ -6,21 +6,21 @@
           full-bleed-section
           layout-engine-section
           background-width--full-bleed
-          section-height--small
+          about-image-section
           content-width--wide
           horizontal-alignment--center
-          vertical-alignment--middle
+          vertical-alignment--bottom
           has-background'>
 
           <div class="section-border">
             <div class="section-background">
               <img :src="aboutImageUrl" alt="Stella G Gitelman Willoughby" width="5383" height="2256"
-                style="display:block;object-position: 50% 50%" sizes="(max-width: 799px) 200vw, 100vw">
+                style="display:block;object-position: 50% 50%;object-fit: contain" sizes="(max-width: 799px) 200vw, 100vw">
               <div class="section-background-overlay" style="opacity: 0;"></div>
             </div>
           </div>
 
-          <div class="content-wrapper">
+          <div id="about-hero-content" class="content-wrapper">
             <div class="content">
               <div data-fluid-engine="true">
                 <div class="fluid-engine fe-664256d4da23e40741b7c461">
@@ -168,6 +168,17 @@
 
 <style scoped>
 @import '@/assets/about/about.css';
+
+.about-image-section {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 5383 / 2256;
+}
+
+#about-hero-content {
+  padding-top: 52px;
+  padding-bottom: 52px;
+}
 </style>
 
 <script setup lang="ts">
